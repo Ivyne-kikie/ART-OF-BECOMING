@@ -1,0 +1,234 @@
+body {
+    background-color: #FFF8F8;
+    color: #49383D;
+    font-family: Georgia, serif;
+}
+h1 {
+    font-size: 58px;
+    text-align: center;
+    color: #B76E79;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+h2 {
+    font-size: 24px;
+    text-align: center;
+    color: #E8A0B0;
+    font-style: italic;
+}* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}nav {
+    text-align: center;
+    padding: 20px;
+    background-color: #FCE4EC;
+}
+
+nav a {
+    text-decoration: none;
+    color: #B76E79;
+    margin: 0 15px;
+    font-size: 15px;
+}
+ nav a:hover {
+    color: #1fc719;
+    transition: color 0.3s ease;
+}.profile-photo {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 130px 130px 10px 10px;
+    display: block;
+    margin: 0 auto 35px;
+    border: 5px solid #FCE4EC;
+}.intro {
+    margin-top: 20px;
+    padding: 20px;
+    border-top: 1px solid #E8A0B0;
+    border-bottom: 1px solid #E8A0B0;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    font-style: italic;
+    font-size: 18px;
+    color: #B76E79;
+    letter-spacing: 1px;
+    text-align: center;
+}#journey {
+    background-color: #FCE4EC;
+    padding: 80px 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.section-label {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #B76E79;
+    margin-bottom: 15px;
+}
+
+#journey h2 {
+    font-size: 36px;
+    color: #B76E79;
+    margin-bottom: 25px;
+}
+
+#journey p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+#achievements {
+    background-color: #FFF8F8;
+    padding: 80px 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#achievements h2 {
+    font-size: 34px;
+    color: #B76E79;
+    margin-bottom: 25px;
+}
+
+#achievements p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 17px;
+}#beliefs {
+    background-color: #FCE4EC;
+    padding: 80px 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#beliefs h2 {
+    font-size: 34px;
+    color: #B76E79;
+    margin-bottom: 25px;
+}
+
+#beliefs p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 17px;
+}#dreams {
+    background-color: #FFF8F8;
+    padding: 80px 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#dreams h2 {
+    font-size: 34px;
+    color: #B76E79;
+    margin-bottom: 25px;
+}
+
+#dreams p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+#memories {
+    background-color: #FCE4EC;
+    padding: 80px 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#memories h2 {
+    font-size: 34px;
+    color: #B76E79;
+    margin-bottom: 25px;
+}
+
+#memories p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 17px;
+}footer {
+    background-color: #B76E79;
+    color: #FFF8F8;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 30px;
+}
+
+footer h2 {
+    font-size: 28px;
+    color: #FFF8F8;
+    font-style: italic;
+}
+
+footer p {
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+footer .copyright {
+    font-size: 12px;
+    margin-top: 25px;
+    opacity: 0.8;
+}.divider {
+    width: 70px;
+    height: 2px;
+    background-color: #E8A0B0;
+    margin: 25px auto;
+}
+section h2 {
+    font-weight: normal;
+    letter-spacing: 1px;
+}.welcome {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #B76E79;
+    margin-bottom: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+}.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.gallery img {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px rgba(73, 56, 61, 0.12);
+}html {
+    scroll-behavior: smooth;
+}.top-button {
+    display: block;
+    margin: 40px auto;
+    padding: 12px 25px;
+    background-color: #FCE4EC;
+    color: #B76E79;
+    border: 1px solid #E8A0B0;
+    border-radius: 30px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.top-button:hover {
+    background-color: #B76E79;
+    color: #FFF8F8;
+}
