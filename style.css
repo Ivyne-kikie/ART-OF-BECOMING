@@ -232,3 +232,39 @@ section h2 {
     background-color: #B76E79;
     color: #FFF8F8;
 }
+/* NOTES IN BLOOM */
+
+#notes {
+    background-color: #a855b3;
+    padding: 70px 30px;
+    text-align: center;
+    margin: 40px 20px;
+    border-radius: 20px;
+}
+
+#notes h2 {
+    color: #cbddd0c5;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+#notes p {
+    color: #020101;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+#notes a {
+    display: inline-block;
+    background-color: #0ef01a;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+#notes a:hover {
+    background-color: #8E3B56;
+}
