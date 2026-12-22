@@ -267,4 +267,6 @@ section h2 {
 
 #notes a:hover {
     background-color: #8E3B56;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(142, 59, 86, 0.25);
 }
